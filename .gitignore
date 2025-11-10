@@ -1,0 +1,18 @@
+# Ignorar archivos compilados de Java
+*.class
+
+# Ignorar carpetas de compilación comunes
+/bin/
+/build/
+/out/
+
+# Ignorar archivos temporales del sistema
+*.log
+*.tmp
+*.DS_Store
+Thumbs.db
+
+# Ignorar archivos de configuración locales (opcional)
+.idea/
+.vscode/
+*.iml
